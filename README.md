@@ -1,47 +1,27 @@
 # Ilyas Ziganshin
 
-**Python backend and LLM tooling.**
+**Python Backend Developer | FastAPI, SQL, Docker**
 
-I build small Python services with tests, Docker, and a measured number for every claim.
+I build APIs and CRM integrations. My work includes routing incoming leads, preventing duplicate records, and turning CRM data into reports that teams can act on.
 
-**Open to remote Python backend and LLM engineer roles.**
-[Email](mailto:ilyas.ziganshn@gmail.com) · [Telegram](https://t.me/z1ganshin_i) · Tashkent, UTC+5
+**Open to remote Python backend roles.** Based in Tashkent (UTC+5).
 
-## Selected work
+[Email](mailto:ilyas.ziganshn@gmail.com) · [Telegram](https://t.me/z1ganshin_i)
 
-### [lead-router](https://github.com/IlyasZiganshn/lead-router)
+## Selected projects
 
-FastAPI service for lead intake. Idempotent writes, CSV import, routing rules in YAML, SQLite.
+### [Lead Router](https://github.com/IlyasZiganshn/lead-router)
 
-**28 tests** · **0 duplicates** across 5 repeated imports · **p95 under 1 ms** on 10k rows
+A FastAPI service for lead intake with CSV import, routing rules in YAML, and SQLite. Send the same lead twice and the second request returns `duplicate: true` without creating another record. The project includes a Docker setup and automated tests.
 
-### [agent-evals](https://github.com/IlyasZiganshn/agent-evals)
+### [CRM Lead Digest](https://github.com/IlyasZiganshn/crm-lead-digest)
 
-Planner-level eval harness for tool-using agents. YAML tasks, recorded observations, any OpenAI-compatible model.
+A public example based on CRM automation I built for a franchise network. It collects leads, removes duplicates, applies rules, and prepares a Telegram digest. A dry run shows what would be sent without sending anything. Built with Node.js, Playwright, and SQLite.
 
-**12 tasks** · **5 tools** · **oracle 12/12** · **constant baseline 0/12** · JSON reports in CI
+### [Agent Evals](https://github.com/IlyasZiganshn/agent-evals)
 
-*A project without a number is not finished.*
+A Python test harness that checks whether an LLM agent selects the right tool and arguments. It includes 12 scenarios and produces JSON reports. The built in oracle validates the harness, not model performance.
 
-## Stack
+## Tools I use
 
-![Python](https://img.shields.io/badge/-Python-1F6FEB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-1F6FEB?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1F6FEB?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-1F6FEB?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-1F6FEB?style=flat-square&logo=docker&logoColor=white)
-![pytest](https://img.shields.io/badge/-pytest-1F6FEB?style=flat-square&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-1F6FEB?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-1F6FEB?style=flat-square&logo=playwright&logoColor=white)
-
-## How I write code
-
-Small modules and functions. A class only where something has state to hold, like a browser session. The test comes before the demo.
-
-## Background
-
-MSc in Software Engineering, BSc in Finance and Credit. Before LLM work I built CRM integrations, webhook queues and browser automations for a marketing company and a franchise network.
-
-## Also on GitHub
-
-[mcp-rag-mini](https://github.com/IlyasZiganshn/mcp-rag-mini) · [ai-browser-agent](https://github.com/IlyasZiganshn/ai-browser-agent) · [crm-lead-digest](https://github.com/IlyasZiganshn/crm-lead-digest) · [telegram-multitool-bot](https://github.com/IlyasZiganshn/telegram-multitool-bot)
+Python, FastAPI, SQL, PostgreSQL, SQLite, Docker, pytest, GitHub Actions.
